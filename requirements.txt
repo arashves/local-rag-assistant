@@ -1,0 +1,20 @@
+# Web & API
+fastapi
+uvicorn
+streamlit
+requests
+
+# Database
+qdrant-client
+langchain-qdrant
+
+# AI & LLM
+langchain
+langchain-community
+langchain-ollama
+langchain-text-splitters
+sentence-transformers
+langchain-classic
+
+# PDF Processing
+pypdf

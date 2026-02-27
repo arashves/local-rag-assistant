@@ -1,0 +1,25 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+build/
+dist/
+
+# --- RAG Data & Databases ---
+# We want the folders to exist, but not the heavy data inside them
+data/*.pdf
+data/*.txt
+qdrant_data/
+ollama_data/
+
+# --- Docker ---
+.docker/
+*.log
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
